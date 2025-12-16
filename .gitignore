@@ -1,0 +1,9 @@
+# Ignore log files
+*.log
+
+# Ignore environment files containing API keys
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
